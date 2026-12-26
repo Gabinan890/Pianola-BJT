@@ -3,7 +3,7 @@ title: "Pianola-BJT"
 github: "https://github.com/Gabinan890/Pianola-BJT"
 description: "A simple piano build with discrete component"
 created_at: "2026-12-25"
-total_time: "6h 50mm"
+total_time: "7h 10mm"
 ---
 # December 25 and 26, 2026: I've built the prototype of my project
 
@@ -17,3 +17,11 @@ Well I've combined the the fade-out circuit and the astable oscillator were the 
 <img src="foto/foto7.jpeg" width="500">
 
 **Total time spent: 6h 50m**
+
+# December 26, 2026: I've done the schematic of my circuit
+
+I've done the schematic of my circuit my goal is to solder all in perfboard but first I will do other test on breadboard and actually in the next days I will try to replace my buzzer with a real speaker recycled from an old monitor.
+
+<img src="foto/foto8.jpeg" width="600">
+
+**Total time spent: 20m**
