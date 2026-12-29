@@ -25,3 +25,14 @@ I've done the schematic of my circuit my goal is to solder all in perfboard but 
 <img src="foto/foto8.jpeg" width="600">
 
 **Total time spent: 20m**
+
+# December 28 and 29, 2026: Start soldering the first prototype!
+
+Well I've discovered  two speaker inside an old monitor and I've decided to use it for my fantastic Pianola-BJT the only problem was that those speaker run ad 1.5W with a resistance of 8 Ohm so this is not good for my tiny BC547 the blows up over 100mA of current so I've just added in series to the astable oscillator a 220 Ohm reistor for limiting the current and a capacitor for don't ruin the speaker with continue current the volume was a little bit low but the sound was better than the buzzer.
+
+After that test I've started soldering since it was my first time I'm still doing however I'm using a perfboard cause it's still a prototype and because actually I hate CAD software, my goal it's to create a Pianola-BJT with 2 notes in a single perfboard but this is taking me a lot of hour in soldering.
+
+<img src="foto/foto9.jpeg" width="500"> <img src="foto/foto10.jpeg" width="500">
+<img src="foto/foto11.jpeg" width="500">
+
+**Total time spent: 7 hours**
