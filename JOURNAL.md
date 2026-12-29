@@ -3,7 +3,7 @@ title: "Pianola-BJT"
 github: "https://github.com/Gabinan890/Pianola-BJT"
 description: "A simple piano build with discrete component"
 created_at: "2026-12-25"
-total_time: "7h 10mm"
+total_time: "14h 10m"
 ---
 # December 25 and 26, 2026: I've built the prototype of my project
 
